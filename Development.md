@@ -3,3 +3,6 @@ Here are the development guidelines for imusify-web repository:
 - develop with a mobile first approach. This means you code the mobile web design mock first and then as you expand the size of the browser add a media query in css to accommodate larger screen sizes. Our typical break point is 480px for wide screens.
 - responsive css/html
 - minimalist html. try to avoid classitis and divits.
+- if you are contributing without team access, please fork the repo and send a pull request to our master branch.
+- if you are a member of the team (official contributor) you can branch off master and submit a pull request to master.
+- please assign pull requests to one either chovy or basit.
