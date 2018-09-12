@@ -9,3 +9,4 @@ Here are the development guidelines for imusify-web repository:
 - try to keep your components and pages less than 100 lines of code (this is not a strict enforcement, just a guideline).
 - if something is going to be re-used in multiple pages, create a component for it that can be called from multiple pages.
 - put styles inside `<style lang="scss" scoped>` block. (no inline styles on markup).
+- use rem instead of pixels. (1.2rem === 12px, 12.5rem = 125px, etc etc)
