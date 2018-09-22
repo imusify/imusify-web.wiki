@@ -11,3 +11,4 @@ Here are the development guidelines for imusify-web repository:
 - put styles inside `<style lang="scss" scoped>` block. (no inline styles on markup).
 - use rem instead of pixels. (1rem === 10px, 1.2rem === 12px, 12.5rem = 125px, etc etc)
 - all text must be localized to English. Please see ./src/l10n/en.json and call `{{t('myKey')}}` or `this.$t('myKey')` to translate.
+- we prefer simplicity over complexity. If you're not sure the approach to take, ask.
