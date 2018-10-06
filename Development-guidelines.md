@@ -10,7 +10,6 @@ Here are the development guidelines for imusify-web repository:
 - if something is going to be re-used in multiple pages, create a component for it that can be called from multiple pages.
 - put styles inside `<style lang="scss" scoped>` block. (no inline styles on markup).
 - use rem instead of pixels. (1rem === 10px, 1.2rem === 12px, 12.5rem = 125px, etc etc)
-- install the free zenhub chrome extension for use with github issues.
 - all text must be localized to English. Please see ./src/l10n/en.json and call `{{t('myKey')}}` or `this.$t('myKey')` to translate.
 - we prefer simplicity over complexity. If you're not sure the approach to take, ask.
 - install the free ZenHub chrome extension for use with GitHub issues. This is how we manage our sprints.
